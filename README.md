@@ -250,3 +250,8 @@ Developed as a campus event management solution to simplify event discovery, reg
 ## License
 
 This project is intended for educational and academic purposes.
+
+## Project Contributors
+
+- Yousuf182007 – Project development and contributions.
+- NeerajSuriya – Original project development.
